@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .signup-box {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      width: 300px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+
+    .signup-box h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .signup-box input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .signup-box button {
+      width: 100%;
+      padding: 10px;
+      background: #007bff;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .signup-box button:hover {
+      background: #0056b3;
+    }
+  </style>
+<body bgcolor="powderblue">
+    
+
+  <div class="signup-box">
+    <h2>Sign Up</h2>
+
+    <form action = "/register" method = "post">
+
+      <input type="text" placeholder="Enter Username" name="userName" required /><br><br>
+
+      <input type="email" placeholder="Enter Email" name="email" required /><br><br>
+      
+      <input type="password" placeholder="Enter Password" name="password" required /><br><br>
+      
+      <button type="submit">Create Account</button>
+    </form>
+  </div>
+
+
+</html>
