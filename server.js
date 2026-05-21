@@ -2,11 +2,12 @@ const express = require('express');
 const ejs = require('ejs');
 const bcrypt = require('bcrypt');
 const db = require('./config/db');
+const morgan = require('morgan');
 const User = require('./model/user');
 
 const app = express();
 app.set('view engine', 'ejs');
-
+app.use(morgan('dev'));
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
